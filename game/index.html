@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LANTERNFALL — The Night Market of Borrowed Stars</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="sky"></canvas>
+<div id="app">
+  <header id="topbar">
+    <div class="brand"><span class="brand-lantern"></span> LANTERNFALL</div>
+    <div id="runstats"></div>
+    <div class="topbtns">
+      <button id="btn-deck" title="View your deck (D)">Deck <b id="deckcount">0</b></button>
+      <button id="btn-map" title="View the market map (M)">Map</button>
+      <button id="btn-help" title="How to play (H)">Help</button>
+      <button id="btn-sound" title="Toggle sound">Sound: on</button>
+    </div>
+  </header>
+  <main id="stage"></main>
+  <div id="overlay" class="hidden"></div>
+  <div id="toast" class="hidden"></div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
